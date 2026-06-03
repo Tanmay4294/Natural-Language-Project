@@ -34,5 +34,53 @@
                 "details": "No quantity, distance, or duration found"
             }
         ]
+    },
+    {
+        "date_saved": "2026-06-03 18:28:03",
+        "workout": [
+            {
+                "exercise": "running",
+                "distance": "5 km"
+            }
+        ]
+    },
+    {
+        "date_saved": "2026-06-03 19:14:29",
+        "workout": [
+            {
+                "exercise": "running",
+                "distance": "5 km"
+            }
+        ]
+    },
+    {
+        "date_saved": "2026-06-03 19:26:13",
+        "workout": [
+            {
+                "exercise": "running",
+                "duration": {
+                    "value": 30,
+                    "unit": "minutes"
+                },
+                "calories": 360,
+                "met": 9.8,
+                "api_detected_from": "i ran 5km for 2 hrs"
+            }
+        ]
+    },
+    {
+        "date_saved": "2026-06-03 19:28:35",
+        "workout": [
+            {
+                "exercise": "running",
+                "duration": {
+                    "value": 5,
+                    "unit": "minutes"
+                },
+                "calories": 60,
+                "met": 9.8,
+                "api_detected_from": "i ran 5 minutes  for 5 km"
+            }
+        ]
     }
 ]

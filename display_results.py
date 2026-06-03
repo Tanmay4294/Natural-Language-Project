@@ -15,8 +15,8 @@ def display_results(extracted_workout_data):
     print("----------------")
 
     if len(extracted_workout_data) == 0:
-        print("No known exercises were detected.")
-        print("Try using words like pushups, running, cycling, walking, or squats.")
+        print("No exercises were returned by the Nutrition API.")
+        print("Check your API credentials, internet connection, or workout text.")
         return
 
     for exercise_data in extracted_workout_data:
@@ -34,6 +34,15 @@ def display_results(extracted_workout_data):
 
         if "duration" in exercise_data:
             print("Duration:", exercise_data["duration"])
+
+        if "calories" in exercise_data:
+            print("Calories Burned:", exercise_data["calories"], "kcal")
+
+        if "met" in exercise_data:
+            print("MET:", exercise_data["met"])
+
+        if "api_detected_from" in exercise_data:
+            print("API Detected From:", exercise_data["api_detected_from"])
 
         if "details" in exercise_data:
             print("Details:", exercise_data["details"])
